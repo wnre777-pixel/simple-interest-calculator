@@ -6,7 +6,7 @@
 
 # Author: Upkar Lidder (IBM)
 # Additional Authors:
-# <wnre777-pixel>
+# wnre777-pixel
 
 # Input:
 # p, principal amount
